@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://abuzahra.abads.site/sitemap.xml
+Sitemap: https://abusara.abads.site/sitemap.xml
