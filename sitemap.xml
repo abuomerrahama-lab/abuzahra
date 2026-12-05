@@ -3,14 +3,16 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://abusara.abads.site/</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
     <image:image><image:loc>https://abusara.abads.site/og-image.jpg</image:loc></image:image>
     <image:image><image:loc>https://abusara.abads.site/img/pickup-800.webp</image:loc></image:image>
+    <image:image><image:loc>https://abusara.abads.site/img/kitchen-800.webp</image:loc></image:image>
+    <image:image><image:loc>https://abusara.abads.site/img/kitchen-appliances-800.webp</image:loc></image:image>
     <image:image><image:loc>https://abusara.abads.site/img/ac-800.webp</image:loc></image:image>
     <image:image><image:loc>https://abusara.abads.site/img/appliances-800.webp</image:loc></image:image>
-    <image:image><image:loc>https://abusara.abads.site/img/kitchen-800.webp</image:loc></image:image>
-    <image:image><image:loc>https://abusara.abads.site/img/office-800.webp</image:loc></image:image>
+    <image:image><image:loc>https://abusara.abads.site/img/electronics-800.webp</image:loc></image:image>
+    <image:image><image:loc>https://abusara.abads.site/img/restaurant-800.webp</image:loc></image:image>
   </url>
 </urlset>
